@@ -1,0 +1,17 @@
+{
+  "name": "vacua-bot-example",
+  "version": "1.0.0",
+  "description": "Exemple de bot complet pour vacua.app avec vacua.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["vacua", "bot", "discord-like", "vacua.js"],
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "vacua.js": "^1.2.2"
+  }
+}
