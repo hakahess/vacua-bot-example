@@ -1,5 +1,3 @@
-const { SlashCommandBuilder } = require('vacua.js')
-
 module.exports = {
   name: 'ready',
   once: true,

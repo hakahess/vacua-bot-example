@@ -15,7 +15,7 @@ module.exports = {
       .addField('📅 Créé le', guild?.createdAt
         ? new Date(guild.createdAt).toLocaleDateString('fr-FR')
         : '?', true)
-      .setColor('#5865F2')
+      .setColor('#7C3AED')
       .setTimestamp()
     await interaction.reply({ embeds: [embed] })
   }

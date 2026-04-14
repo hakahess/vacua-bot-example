@@ -16,14 +16,14 @@ module.exports = {
     )
     .addStringOption(opt =>
       opt.setName('couleur')
-        .setDescription('Couleur hex (ex: #FF5733) — défaut : #5865F2')
+        .setDescription('Couleur hex (ex: #FF5733) — défaut : #7C3AED')
         .setRequired(false)
     ),
 
   async execute(interaction) {
     const titre       = interaction.options?.getString?.('titre')
     const description = interaction.options?.getString?.('description') ?? ''
-    const couleur     = interaction.options?.getString?.('couleur') ?? '#5865F2'
+    const couleur     = interaction.options?.getString?.('couleur') ?? '#7C3AED'
 
     const embed = new EmbedBuilder()
       .setTitle(titre)

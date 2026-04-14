@@ -40,7 +40,7 @@ module.exports = {
       .addField('Utilisateur', target.username ?? target.name ?? target.id, true)
       .addField('Modérateur', interaction.member?.user?.username ?? '?', true)
       .addField('Raison', raison, false)
-      .setColor('#ED4245')
+      .setColor('#F85149')
       .setTimestamp()
 
     await interaction.reply({ embeds: [embed] })

@@ -14,7 +14,7 @@ module.exports = {
       .addField('🎲 Fun', '`/coin` `/dice` `/8ball` `/poll`', false)
       .addField('🛡️ Modération', '`/ban` `/kick` `/mute` `/clear`', false)
       .addField('🎨 Embed', '`/embed` `/color`', false)
-      .setColor('#5865F2')
+      .setColor('#7C3AED')
       .setTimestamp()
     await interaction.reply({ embeds: [embed] })
   }

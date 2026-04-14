@@ -136,7 +136,7 @@ const embed = new EmbedBuilder()
   .setTitle('Mon titre')
   .setDescription('Ma description')
   .addField('Champ', 'Valeur', true)   // true = inline
-  .setColor('#5865F2')
+  .setColor('#7C3AED')
   .setFooter('Mon footer')
   .setTimestamp()
 
